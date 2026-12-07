@@ -16,7 +16,7 @@ const UNIFORMITY_MAX_SAMPLES: usize = 128;
 const UNIFORMITY_MIN_SAMPLES: usize = 4;
 const UNIFORMITY_RHYTHM_TOLERANCE: f64 = 0.10;
 const UNIFORMITY_SPACING_TOLERANCE: f64 = 0.25;
-const MIN_UNIFORMITY_NERF: f64 = 0.7;
+const MIN_UNIFORMITY_NERF: f64 = 0.1;
 
 pub fn evaluate_diff_of(
     curr: &OsuDifficultyObject<'_>,
